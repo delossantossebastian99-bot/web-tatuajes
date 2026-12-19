@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinta & Piel | Estudio de Tatuajes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegación Glassmorphism -->
+    <header class="navbar">
+        <div class="logo">TINTA <span>&</span> PIEL</div>
+        <nav class="nav-links" id="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#galeria">Trabajos</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="subtitle">ARTE PERMANENTE • DISEÑOS ÚNICOS</p>
+            <h1>Tu historia,<br>grabada en la piel</h1>
+            <p class="description">Creamos piezas personalizadas con los más altos estándares de higiene, detalle y técnica en un ambiente privado y seguro.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/59894164474?text=Hola!%20Me%20gustar%C3%ADa%20cotizar%20un%20tatuaje." target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Agendar mi sesión
+                </a>
+                <a href="#galeria" class="btn btn-secondary">Ver portafolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Confianza -->
+    <section class="trust-bar">
+        <div class="trust-item">
+            <i class="fas fa-shield-alt"></i>
+            <h3>100% Estéril</h3>
+            <p>Materiales descartables y tintas certificadas de primera línea.</p>
+        </div>
+        <div class="trust-item">
+            <i class="fas fa-pen-nib"></i>
+            <h3>Diseño Exclusivo</h3>
+            <p>No copiamos tatuajes. Cada pieza se dibuja pensada para tu anatomía.</p>
+        </div>
+        <div class="trust-item">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h3>Seguimiento</h3>
+            <p>Te acompañamos en todo el proceso de curado hasta que cicatrice.</p>
+        </div>
+    </section>
+
+    <!-- Galería con Filtros -->
+    <section id="galeria" class="section">
+        <div class="section-header">
+            <span class="tag">Portafolio</span>
+            <h2>Últimos Trabajos</h2>
+            <p>Explora nuestros estilos y encuentra inspiración para tu próxima pieza.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="realismo">Realismo</button>
+            <button class="filter-btn" data-filter="fineline">Fine Line</button>
+            <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="realismo">
+                <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=800&q=80" alt="Tatuaje Realismo">
+                <div class="gallery-info"><span>Realismo</span></div>
+            </div>
+            <div class="gallery-item" data-category="fineline">
+                <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=800&q=80" alt="Tatuaje Fine Line">
+                <div class="gallery-info"><span>Fine Line</span></div>
+            </div>
+            <div class="gallery-item" data-category="blackwork">
+                <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=800&q=80" alt="Tatuaje Blackwork">
+                <div class="gallery-info"><span>Blackwork</span></div>
+            </div>
+            <div class="gallery-item" data-category="realismo">
+                <img src="https://images.unsplash.com/photo-1590246814883-57767bbab1eb?auto=format&fit=crop&w=800&q=80" alt="Tatuaje Sombra">
+                <div class="gallery-info"><span>Realismo</span></div>
+            </div>
+            <div class="gallery-item" data-category="fineline">
+                <img src="https://images.unsplash.com/photo-1562962245-16c23b8f3955?auto=format&fit=crop&w=800&q=80" alt="Tatuaje Detalle">
+                <div class="gallery-info"><span>Fine Line</span></div>
+            </div>
+            <div class="gallery-item" data-category="blackwork">
+                <img src="https://images.unsplash.com/photo-1542382257-80dedb725088?auto=format&fit=crop&w=800&q=80" alt="Estudio de tatuajes">
+                <div class="gallery-info"><span>Blackwork</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proceso -->
+    <section id="proceso" class="section process-section">
+        <div class="process-container">
+            <div class="process-text">
+                <span class="tag">El Estudio</span>
+                <h2>Así cobramos vida a tu idea</h2>
+                <p>Desde el primer boceto hasta el último trazo, cuidamos cada detalle. Trabajamos con cita previa para dedicarte el 100% de nuestra atención.</p>
+                <ul class="process-list">
+                    <li><span>01.</span> Cuéntanos tu idea y la zona del cuerpo por WhatsApp.</li>
+                    <li><span>02.</span> Diseñamos una propuesta única y te pasamos el presupuesto.</li>
+                    <li><span>03.</span> Reservamos tu fecha y preparamos todo para tu sesión.</li>
+                </ul>
+                <a href="https://wa.me/59894164474?text=Hola!%20Tengo%20una%20idea%20para%20un%20tatuaje%20y%20quiero%20consultar." target="_blank" class="btn btn-primary">Consultar por mi idea</a>
+            </div>
+            <div class="process-image-box">
+                <img src="https://images.unsplash.com/photo-1542382257-80dedb725088?auto=format&fit=crop&w=1000&q=80" alt="Proceso de tatuaje en estudio">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="footer">
+        <div class="footer-content">
+            <h2>¿Listo para tu próximo tatuaje?</h2>
+            <p>Escríbenos directamente y te respondemos a la brevedad.</p>
+            <a href="https://wa.me/59894164474?text=Hola!%20Quisiera%20consultar%20disponibilidad." target="_blank" class="btn btn-whatsapp-large">
+                <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+            </a>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tinta & Piel Studio. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/59894164474?text=Hola!%20Vi%20tu%20p%C3%A1gina%20y%20quiero%20consultar%20por%20un%20tatuaje." class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" id="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Vista ampliada">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
